@@ -11,7 +11,7 @@ def load_model(hf_token):
             model_name=model_name,
             load_in_4bit=True,
             token=hf_token,
-            use_zero=True,  # Ensure ZeroGPU usage
+            # use_zero=True,  # Ensure ZeroGPU usage
         )
         return model, tokenizer
     except Exception as e:
