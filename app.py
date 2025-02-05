@@ -61,7 +61,7 @@ iface = gr.Interface(
     outputs="text",
     live=True,
     title="SQL Injection Classifier",
-    description="Enter an SQL query and your Hugging Face token to classify whether the query is a normal SQL query or a SQL injection attack."
+    description="Enter an SQL query and your Hugging Face token to classify whether the query is a normal SQL query (0) or a SQL injection attack (1)."
 )
 
 # Launch the Gradio app
